@@ -35,6 +35,8 @@ The `icon()` function returns the path to the applications icon and will load th
 ## The application icon
 This should be a 250 x 250px PNG file, the file name isn't important as you explicitly point to the file in the interface file, but for conventions sake make it the name of the app, lowercase, no special characters, and replace whitespace with underscores.
 
+In this example it would be stored as `/storage/app/public/supportedapps/nzbget.png`
+
 ## Adding the application to the supported list
 Edit /app/Item.php and add your app to the the 
 ```
