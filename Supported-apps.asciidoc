@@ -9,7 +9,7 @@ Additionally, if the app has an API and you want to show live stat details on a 
 - A blade file in `/resources/views/supportedapps/`
 
 ## The interface file
-For this example we'll use the NZBGet app
+For this example we'll use the NZBGet app, if it was going to be an enhanced app you would also need to implement the Contracts\Livestats interface, but for the purpose of this tutorial it's not needed
 ```
 <?php namespace App\SupportedApps;
 
@@ -23,20 +23,14 @@ class Nzbget implements Contracts\Applications {
     {
         return 'supportedapps/nzbget.png';
     }
-    public function configDetails()
-    {
-        return 'nzbget';
-    }
    
 }
 ```
-A supported application has 2 roles, the first is to provide some basic defaults to make adding an app quicker and the second is to provide access to an apps API.
+A supported application has a single roles, that is to provide some basic defaults to make adding an app quicker an enhanced app on the other hand outputs data from an apps API, we'll cover Enhanced apps in another entry
 
 It should be pretty simple to follow, the `defaultColour()` returns a hex value that is automatically applied to the colour field.
 
 The `icon()` function returns the path to the applications icon and will load the image into the choose icon section.
-
-`configDetails()` should either return null or the name of a blade file within `/resources/views/supportedapps/` in this case using 'nzbget' will match `/resources/views/supportedapps/nzbget.blade.php` - This file will be loaded into the form when a supported app is selected.
 
 ## The application icon
 This should be a 250 x 250px PNG file, the file name isn't important as you explicitly point to the file in the interface file, but for conventions sake make it the name of the app, lowercase, no special characters, and replace whitespace with underscores.
