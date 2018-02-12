@@ -1,4 +1,4 @@
-Creating a new supported app consists of a minimum of 3 things:
+Creating a new Foundation app consists of a minimum of 3 things:
 
 - A new interface in `/App/SupportedApps/`
 - An application icon in `/storage/app/public/supportedapps/` which is 250 x 250px.
