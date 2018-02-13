@@ -26,7 +26,7 @@ class Nzbget implements Contracts\Applications {
    
 }
 ```
-A supported application has a single roles, that is to provide some basic defaults to make adding an app quicker an enhanced app on the other hand outputs data from an apps API, we'll cover Enhanced apps in another entry
+A supported application has a single roles, that is to provide some basic defaults to make adding an app quicker an enhanced app on the other hand outputs data from an apps API, we'll cover Enhanced apps in another entry.
 
 The `defaultColour()` returns a hex value that is automatically applied to the colour field. Background colours tend to look better darker and more desaturated, a user can change it to any colour they like, but for default colours please use a colour picker to pick a part of the main logo then choose a darker more desaturated version of it.
 
