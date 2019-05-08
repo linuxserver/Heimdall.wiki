@@ -1,2 +1,2 @@
-* https://apps.heimdall.site/
 * https://github.com/linuxserver/Heimdall-Apps/wiki
+* https://apps.heimdall.site/
