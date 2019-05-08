@@ -1,1 +1,2 @@
-Welcome to the Heimdall wiki!
+* https://apps.heimdall.site/
+* https://github.com/linuxserver/Heimdall-Apps/wiki
